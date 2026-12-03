@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO -->
+  <title>EcoFresh — экологичный освежитель воздуха для дома</title>
+  <meta name="description" content="EcoFresh — экологичный освежитель воздуха для дома. Помогает убрать неприятные бытовые запахи и создать уютную атмосферу. Предварительная цена — 990 ₽. Оставьте заявку.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#4CAF50">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="EcoFresh — свежесть в доме без лишней химии">
+  <meta property="og:description" content="Экологичный освежитель воздуха для дома. Помогает убрать неприятные бытовые запахи. Предварительная цена — 990 ₽.">
+  <meta property="og:image" content="assets/ecofresh-product-1200.jpg">
+  <meta property="og:locale" content="ru_RU">
+
+  <!-- Favicon (встроенный SVG, без внешних зависимостей) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%234CAF50'/%3E%3Cpath d='M16 26a8 8 0 0 1-8-8c0-6 5-9 11-9 0 6-2 9-3 17z' fill='%23FFFFFF'/%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <!-- Шапка -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#hero" aria-label="EcoFresh — на первый экран страницы">
+        <svg class="brand__mark" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 21a8 8 0 0 1-8-8c0-6 5-9 11-9 0 6-2 9-3 17z"/>
+        </svg>
+        <span class="brand__name">EcoFresh</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a class="site-nav__link" href="#problem">Проблема</a>
+        <a class="site-nav__link" href="#benefits">Преимущества</a>
+        <a class="site-nav__link" href="#audience">Для кого</a>
+        <a class="site-nav__link" href="#usage">Как использовать</a>
+        <a class="site-nav__link site-nav__cta" href="#order">Заказать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. Первый экран -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__offer">Предварительный оффер · EcoFresh — свежесть в доме без лишней химии</p>
+          <h1 class="hero__title" id="hero-title">Свежесть, которую приятно впустить в дом</h1>
+          <p class="hero__lead">EcoFresh — экологичный освежитель воздуха для дома. Помогает убрать неприятные бытовые запахи и создать уютную атмосферу в квартире.</p>
+
+          <div class="hero__price" aria-label="Предварительная цена">
+            <span class="hero__price-value">990 ₽</span>
+            <span class="hero__price-note">предварительная цена</span>
+          </div>
+
+          <div class="hero__actions">
+            <a class="btn" href="#order">Заказать EcoFresh</a>
+          </div>
+
+          <ul class="hero__terms">
+            <li>Доставка рассчитывается отдельно</li>
+            <li>Срок доставки уточняется при подтверждении заказа</li>
+            <li>Оплата — после согласования заказа</li>
+          </ul>
+        </div>
+
+        <figure class="hero__media">
+          <picture>
+            <source type="image/webp"
+                    srcset="assets/ecofresh-product-480.webp 480w,
+                            assets/ecofresh-product-800.webp 800w,
+                            assets/ecofresh-product-1200.webp 1200w"
+                    sizes="(min-width: 820px) 450px, min(90vw, 440px)">
+            <img class="hero__img" src="assets/ecofresh-product-1200.jpg"
+                 alt="EcoFresh — освежитель воздуха для дома"
+                 width="1200" height="1200" fetchpriority="high" decoding="async">
+          </picture>
+          <figcaption class="hero__caption">Визуальный концепт продукта.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. Проблема -->
+    <section class="section section--gray" id="problem" aria-labelledby="problem-title">
+      <div class="container">
+        <p class="section__kicker">Проблема</p>
+        <h2 class="section__title" id="problem-title">Знакомые запахи, которые хочется убрать</h2>
+        <p class="section__lead">Бытовые запахи появляются каждый день. Убрать их хочется быстро — и без длинного списка непонятных ингредиентов.</p>
+
+        <ul class="problem__list">
+          <li class="problem__item">
+            <h3 class="card__title">Запах жареной пищи</h3>
+            <p class="card__text">После приготовления ужина запах может держаться в квартире до самого вечера.</p>
+          </li>
+          <li class="problem__item">
+            <h3 class="card__title">Душная ванная</h3>
+            <p class="card__text">В ванной без окна хочется держать дверь приоткрытой, особенно после принятия ванны.</p>
+          </li>
+          <li class="problem__item">
+            <h3 class="card__title">Непонятные составы</h3>
+            <p class="card__text">На этикетках бытовой химии — длинные названия и мелкий шрифт. Разобраться в составе непросто.</p>
+          </li>
+        </ul>
+
+        <p class="problem__outro">Хочется найти простое средство, в состав которого легко заглянуть и которому можно доверить свежесть дома.</p>
+      </div>
+    </section>
+
+    <!-- 3. Решение -->
+    <section class="section" id="solution" aria-labelledby="solution-title">
+      <div class="container">
+        <p class="section__kicker">Решение</p>
+        <h2 class="section__title" id="solution-title">EcoFresh — помощник в создании свежести</h2>
+
+        <div class="solution__card">
+          <p class="solution__slogan">«EcoFresh — свежесть в доме без лишней химии»</p>
+          <p class="card__text">EcoFresh — экологичный освежитель воздуха для дома. Его назначение простое: освежить воздух в помещении и помочь справиться с неприятными бытовыми запахами — на кухне, в гостиной, в ванной.</p>
+          <p class="card__text">Мы готовим информацию о продукте открыто. Состав и упаковка уточняются у производителя и публикуются только после проверки.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Преимущества -->
+    <section class="section section--gray" id="benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <p class="section__kicker">Преимущества</p>
+        <h2 class="section__title" id="benefits-title">Три причины обратить внимание на EcoFresh</h2>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 4 13c0-4 3-8 9-9 1 6-2 11-6 12"/>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Экологичность</h3>
+            <p class="card__text">Продукт для тех, кто выбирает ответственное потребление. Детали о составе и упаковке уточняются у производителя и публикуются после проверки.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Забота о домашнем комфорте</h3>
+            <p class="card__text">Помогает освежить воздух и поддерживать уютную атмосферу в доме — после уборки, готовки или долгого дня.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9.59 4.59A2 2 0 1 1 11 8H2"/>
+                <path d="M12.41 19.41A2 2 0 1 0 14 16H2"/>
+                <path d="M17.73 7.73A2.5 2.5 0 1 1 19.5 12H2"/>
+              </svg>
+            </div>
+            <h3 class="card__title">Устранение неприятных запахов</h3>
+            <p class="card__text">Разработан, чтобы помочь с бытовыми запахами: на кухне после ужина, в ванной, у мусорного ведра.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Для кого -->
+    <section class="section" id="audience" aria-labelledby="audience-title">
+      <div class="container">
+        <p class="section__kicker">Для кого</p>
+        <h2 class="section__title" id="audience-title">Кому подойдёт EcoFresh</h2>
+
+        <div class="cards">
+          <article class="card card--scenario">
+            <h3 class="card__title">Вы внимательно читаете состав</h3>
+            <p class="card__text">Вы серьёзно относитесь к выбору бытовых средств и хотите понимать, что попадает в ваш дом. EcoFresh даёт повод разобраться в деталях.</p>
+          </article>
+
+          <article class="card card--scenario">
+            <h3 class="card__title">Вы выбираете экологичные решения</h3>
+            <p class="card__text">Вы предпочитаете натуральные бытовые средства и поддерживаете ответственные бренды. EcoFresh ориентирован на такую заботу об окружающей среде.</p>
+          </article>
+
+          <article class="card card--scenario">
+            <h3 class="card__title">Вы цените уют в доме</h3>
+            <p class="card__text">Вам важно, чтобы дома было приятно находиться: гостям, семье и вам самим. Свежий воздух — часть этой атмосферы.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Сценарий использования -->
+    <section class="section section--gray" id="usage" aria-labelledby="usage-title">
+      <div class="container">
+        <p class="section__kicker">Как использовать</p>
+        <h2 class="section__title" id="usage-title">Пример использования: вечер после ужина</h2>
+        <p class="section__lead">Представьте ситуацию: ужин приготовлен, гости уже в пути, но воздух на кухне и в гостиной напоминает о готовке.</p>
+
+        <ol class="steps">
+          <li class="steps__item">
+            <span class="steps__number" aria-hidden="true">1</span>
+            <p class="card__text">Проветрите помещение: откройте окно и дайте кухне подышать несколько минут.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__number" aria-hidden="true">2</span>
+            <p class="card__text">Распылите EcoFresh в воздух в центре помещения, следуя рекомендациям на упаковке.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__number" aria-hidden="true">3</span>
+            <p class="card__text">Вернитесь к своим делам. Если нужно, повторите распыление или проветрите ещё раз.</p>
+          </li>
+        </ol>
+
+        <p class="usage__note">Это пример возможного использования, а не описание реального кейса. Результат не гарантируется.</p>
+      </div>
+    </section>
+
+    <!-- 7. Форма заявки и финальный CTA -->
+    <section class="section section--order" id="order" aria-labelledby="order-title">
+      <div class="container order__grid">
+        <div class="order__content">
+          <h2 class="section__title" id="order-title">Хотите попробовать EcoFresh?</h2>
+          <p class="section__lead">Оставьте заявку. Мы свяжемся с вами, чтобы согласовать детали заказа.</p>
+
+          <div class="order__terms order__card">
+            <h3 class="card__title">Предварительные условия заказа</h3>
+            <ul class="terms-list">
+              <li class="terms-list__item">
+                <svg viewBox="0 0 24 24" class="terms-list__icon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+                <span><strong>Цена:</strong> 990 ₽</span>
+              </li>
+              <li class="terms-list__item">
+                <svg viewBox="0 0 24 24" class="terms-list__icon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+                <span><strong>Доставка:</strong> рассчитывается отдельно</span>
+              </li>
+              <li class="terms-list__item">
+                <svg viewBox="0 0 24 24" class="terms-list__icon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+                <span><strong>Срок доставки:</strong> уточняется при подтверждении заказа</span>
+              </li>
+              <li class="terms-list__item">
+                <svg viewBox="0 0 24 24" class="terms-list__icon" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+                <span><strong>Оплата:</strong> после согласования заказа</span>
+              </li>
+            </ul>
+            <p class="order__terms-note">Условия предварительные и могут быть уточнены до оформления заказа.</p>
+          </div>
+        </div>
+
+        <div class="order__card order__form-card">
+          <form class="order__form" id="order-form" action="" method="post">
+            <div class="field">
+              <label class="field__label" for="name">Имя</label>
+              <input class="input" type="text" id="name" name="name" autocomplete="name" placeholder="Как к вам обращаться" required aria-required="true">
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="phone">Телефон</label>
+              <input class="input" type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 900 000-00-00" required aria-required="true" aria-describedby="phone-hint">
+              <span class="field__hint" id="phone-hint">Например: +7 900 000-00-00</span>
+            </div>
+
+            <button class="btn btn--block btn--lg" type="submit">Оставить заявку на EcoFresh</button>
+
+            <p class="order__demo-note">Демонстрационная форма. Заявка не отправляется, персональные данные не сохраняются. Реальный обработчик подключим после согласования сервиса.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <svg class="brand__mark" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 21a8 8 0 0 1-8-8c0-6 5-9 11-9 0 6-2 9-3 17z"/>
+        </svg>
+        <span class="brand__name">EcoFresh</span>
+      </div>
+
+      <p class="site-footer__note">Это концептуальная страница (MVP). Информация о продукте, составе, цене и условиях заказа носит предварительный характер и уточняется перед публикацией.</p>
+      <p class="site-footer__note">* Формулировка «без лишней химии» и другие характеристики продукта требуют проверки по фактическому составу перед публикацией.</p>
+      <p class="site-footer__legal">* Бренд, логотип, фотографии являются собирательными образами, созданными для иллюстрации реальных результатов работы. Любые совпадения случайны.</p>
+      <p class="site-footer__legal">Правообладатель lanaerm_prof. Все права защищены. Использование без письменного разрешения запрещено.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Демонстрационная форма заявки.
+    // Обработчик заявок ещё не согласован: отправка не выполняется и не имитируется,
+    // персональные данные не сохраняются.
+    // При подключении реального сервиса уберите этот скрипт и задайте action формы.
+    document.addEventListener('submit', function (event) {
+      if (event.target && event.target.matches('#order-form')) {
+        event.preventDefault();
+      }
+    });
+  </script>
+</body>
+</html>
